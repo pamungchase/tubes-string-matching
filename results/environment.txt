@@ -1,0 +1,5 @@
+python=3.14.0
+impl=CPython
+machine=Windows-11-10.0.26300-SP0
+cpu=AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD
+args={'pattern': 'bit.ly/gratis-hadiah', 'sizes': [1, 10, 20, 50, 100, 500, 1000, 5000, 10000], 'scenarios': ['best', 'average', 'worst', 'near_miss'], 'algos': ['iteratif', 'rekursif'], 'repeats': 5, 'warmup': 1, 'max_depth': 12000, 'seed': 42, 'hit_rate': 0.15, 'keep_gc': False, 'snap': None, 'outdir': 'results', 'no_plots': False}

@@ -1,0 +1,73 @@
+scenario,n,m,pattern_used,algorithm,status,note,comparisons,bound_best,bound_worst,matches,first_positions,mean_ms,std_ms,min_ms,repeats,consistent
+best,1,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),0,0,0,0,,0.01618,0.004269309077590893,0.0132,5,True
+best,1,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),0,0,0,0,,0.02112,0.00462190436941311,0.0171,5,True
+best,10,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),0,0,0,0,,0.01868,0.0029012066455183787,0.016,5,True
+best,10,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),0,0,0,0,,0.0178,0.0026334388164527384,0.0133,5,True
+best,20,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),1,1,20,0,,0.01154,0.00039115214431215914,0.0111,5,True
+best,20,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),1,1,20,0,,0.015460000000000002,0.0018862661530123475,0.0124,5,True
+best,50,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),31,31,620,0,,0.015739999999999997,0.00019493588689617998,0.0156,5,True
+best,50,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),31,31,620,0,,0.026379999999999997,0.018310570717484476,0.0169,5,True
+best,100,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),81,81,1620,0,,0.02478,0.0035737935027082912,0.0219,5,True
+best,100,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),81,81,1620,0,,0.03806,0.012589598881616525,0.026,5,True
+best,500,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),481,481,9620,0,,0.0851,0.02809305964112845,0.0498,5,True
+best,500,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),481,481,9620,0,,0.32758000000000004,0.10822673884026997,0.1911,5,True
+best,1000,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),981,981,19620,0,,0.15458,0.05252458471991949,0.0942,5,True
+best,1000,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),981,981,19620,0,,0.5393600000000001,0.06146302140311685,0.4704,5,True
+best,5000,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),4981,4981,99620,0,,0.71196,0.01362306867045746,0.7004,5,True
+best,5000,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),4981,4981,99620,0,,2.3388400000000003,0.385739164462205,1.7348,5,True
+best,10000,20,bit.ly/gratis-hadiah,iteratif,OK,C=n-m+1 (Theta(n)),9981,9981,199620,0,,1.6203600000000002,0.22863885933935205,1.386,5,True
+best,10000,20,bit.ly/gratis-hadiah,rekursif,OK,C=n-m+1 (Theta(n)),9981,9981,199620,0,,4.7206,0.3982718983307762,4.2531,5,True
+average,1,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",0,0,0,0,,0.012,0.0025729360660537216,0.0102,5,True
+average,1,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",0,0,0,0,,0.013739999999999999,0.0006693280212272608,0.013,5,True
+average,10,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",0,0,0,0,,0.011699999999999999,0.0018841443681416772,0.0097,5,True
+average,10,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",0,0,0,0,,0.014119999999999999,0.001972815247305231,0.0117,5,True
+average,20,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",1,1,20,0,,0.01206,0.0005549774770204642,0.0116,5,True
+average,20,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",1,1,20,0,,0.015279999999999998,0.0005263078946776308,0.0146,5,True
+average,50,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",31,31,620,0,,0.016720000000000002,0.0018965758619153624,0.0156,5,True
+average,50,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",31,31,620,0,,0.027800000000000002,0.005906352512337881,0.0216,5,True
+average,100,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",100,81,1620,1,42,0.0256,0.00337860918130523,0.0198,5,True
+average,100,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",100,81,1620,1,42,0.048060000000000005,0.006625179242858265,0.0423,5,True
+average,500,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",526,481,9620,2,"42,141",0.08508,0.002192487172140356,0.0833,5,True
+average,500,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",526,481,9620,2,"42,141",0.3323,0.06158814821051207,0.2776,5,True
+average,1000,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",1069,981,19620,4,"42,141,545,877",0.20622,0.029883390035268756,0.1787,5,True
+average,1000,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",1069,981,19620,4,"42,141,545,877",0.5638,0.14469749479517607,0.395,5,True
+average,5000,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",5457,4981,99620,19,"42,141,545,877,1101,1410,1620,1698,1959,2425",0.8982000000000001,0.42140031442797954,0.4833,5,True
+average,5000,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",5457,4981,99620,19,"42,141,545,877,1101,1410,1620,1698,1959,2425",2.66466,0.12610546379915505,2.5733,5,True
+average,10000,20,bit.ly/gratis-hadiah,iteratif,OK,"teks sintetis, hit_rate=0.15, seed=42",10979,9981,199620,40,"42,141,545,877,1101,1410,1620,1698,1959,2425",1.686,0.39936562821554883,1.2335,5,True
+average,10000,20,bit.ly/gratis-hadiah,rekursif,OK,"teks sintetis, hit_rate=0.15, seed=42",10979,9981,199620,40,"42,141,545,877,1101,1410,1620,1698,1959,2425",5.417479999999999,0.40545665243031836,5.0275,5,True
+worst,1,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,0,0,0,0,,0.010679999999999999,0.0028977577538503796,0.0087,5,True
+worst,1,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,0,0,0,0,,0.01278,0.003210451681617401,0.011,5,True
+worst,10,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,0,0,0,0,,0.0098,0.0013095800853708793,0.0086,5,True
+worst,10,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,0,0,0,0,,0.014119999999999999,0.003134804619111054,0.0113,5,True
+worst,20,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,20,1,20,0,,0.01162,0.0015238110119040354,0.0102,5,True
+worst,20,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,20,1,20,0,,0.01608,0.004430237013975664,0.0139,5,True
+worst,50,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,620,31,620,0,,0.06582,0.02827838397080003,0.0525,5,True
+worst,50,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,620,31,620,0,,0.1055,0.04327770788754876,0.0849,5,True
+worst,100,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,1620,81,1620,0,,0.1534,0.06680505220415592,0.1226,5,True
+worst,100,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,1620,81,1620,0,,0.32717999999999997,0.15604403865575894,0.256,5,True
+worst,500,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,9620,481,9620,0,,0.8165800000000001,0.24763411921623404,0.7015,5,True
+worst,500,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,9620,481,9620,0,,1.9059000000000001,0.2778639685169705,1.6493,5,True
+worst,1000,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,19620,981,19620,0,,1.6695,0.46508818518642253,1.4356,5,True
+worst,1000,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,19620,981,19620,0,,3.75422,0.40399286132306833,3.3689,5,True
+worst,5000,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,99620,4981,99620,0,,8.5823,1.5461072262297977,7.2359,5,True
+worst,5000,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,99620,4981,99620,0,,17.811439999999997,1.0601851409070011,17.0881,5,True
+worst,10000,20,aaaaaaaaaaaaaaaaaaab,iteratif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,199620,9981,199620,0,,14.76078,0.49608184506188097,14.1354,5,True
+worst,10000,20,aaaaaaaaaaaaaaaaaaab,rekursif,OK,pola diganti 'aaaaaaaaaaaa…' (len=20); C=(n-m+1)*m,199620,9981,199620,0,,34.67532,0.3603248978352734,34.4552,5,True
+near_miss,1,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),0,0,0,0,,0.01042,0.003763243282064023,0.0066,5,True
+near_miss,1,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),0,0,0,0,,0.011859999999999999,0.0017256882684888368,0.0106,5,True
+near_miss,10,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),0,0,0,0,,0.009260000000000001,0.0009889388252060894,0.0083,5,True
+near_miss,10,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),0,0,0,0,,0.012939999999999998,0.0040887650947443776,0.0106,5,True
+near_miss,20,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),20,1,20,0,,0.01174,0.001203328716519306,0.0109,5,True
+near_miss,20,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),20,1,20,0,,0.0182,0.004161129654312636,0.0149,5,True
+near_miss,50,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),69,31,620,0,,0.01482,0.0020571825392998065,0.0132,5,True
+near_miss,50,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),69,31,620,0,,0.02394,0.004474147963579212,0.0206,5,True
+near_miss,100,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),176,81,1620,0,,0.02434,0.0033619934562696572,0.022,5,True
+near_miss,100,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),176,81,1620,0,,0.08836,0.020440719165430554,0.071,5,True
+near_miss,500,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),956,481,9620,0,,0.10347999999999999,0.04333620887895017,0.0837,5,True
+near_miss,500,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),956,481,9620,0,,0.302,0.06500769185258003,0.2552,5,True
+near_miss,1000,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),1931,981,19620,0,,0.20103999999999997,0.08774570074938144,0.161,5,True
+near_miss,1000,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),1931,981,19620,0,,0.67432,0.36298798464963,0.5067,5,True
+near_miss,5000,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),9731,4981,99620,0,,0.9254999999999999,0.29186841213122056,0.7928,5,True
+near_miss,5000,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),9731,4981,99620,0,,2.48548,0.10470074975853808,2.3567,5,True
+near_miss,10000,20,bit.ly/gratis-hadiah,iteratif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),19481,9981,199620,0,,2.40014,0.47586999590224216,1.5931,5,True
+near_miss,10000,20,bit.ly/gratis-hadiah,rekursif,OK,URL hampir cocok berulang (m-1 karakter cocok lalu gagal),19481,9981,199620,0,,5.21398,0.7416506232721711,4.8097,5,True
